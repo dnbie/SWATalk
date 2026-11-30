@@ -1,0 +1,21 @@
+{
+  "name": "raaji-ai",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "test:e2e": "npm run build && node --test tests/journey.test.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "0.451.0",
+    "react": "19.0.0",
+    "react-dom": "19.0.0"
+  },
+  "devDependencies": {
+    "jsdom": "^16.7.0",
+    "tailwindcss": "3.4.17",
+    "vite": "4.4.8"
+  }
+}
